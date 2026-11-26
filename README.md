@@ -1,227 +1,332 @@
 
-<!--
-PROFILE PHOTO:
-Upload your actual photograph to:
-assets/profile-photo.jpg
+<div align="center">
 
-Do not change the image path unless you also update the src below.
--->
+<img src="assets/punith-hero.gif" width="100%" alt="Angajala Punith Kumar — Developer Profile Banner" />
+
+</div>
 
 <table>
 <tr>
 <td width="72%" valign="middle">
 
-<h1>Angajala Punith Kumar</h1>
+# Angajala Punith Kumar
 
-<p>
-Diploma Student · Computer Science & Artificial Intelligence<br/>
-Founder · Naverion Technologies<br/>
+**Founder — Naverion Technologies**
+
+Diploma Student · Computer Science & Artificial Intelligence  
 Andhra Pradesh, India
-</p>
 
-<p>
-I build software, work on product ideas and learn by solving problems.
-</p>
+I build software products and work across frontend engineering, backend systems, database design, and application architecture.
 
-<p>
-<a href="https://www.linkedin.com/in/punith-kumar-angajala/">LinkedIn</a>
-&nbsp;·&nbsp;
-<a href="https://victorxbot.lovable.app">VICTOR-X</a>
-</p>
+My current focus is developing **VICTOR-X**, a gold-market intelligence and signal analysis platform. I enjoy understanding how systems work internally, solving engineering problems, and turning ideas into usable software.
 
 </td>
-<td width="28%" align="right" valign="middle">
+<td width="28%" align="center" valign="middle">
 
-<img src="./assets/profile-photo.jpg" width="160" alt="Angajala Punith Kumar"/>
+<img src="assets/profile-photo.jpg" width="190" alt="Angajala Punith Kumar" />
 
 </td>
 </tr>
 </table>
 
+<div align="center">
+
+<a href="https://www.linkedin.com/in/punith-kumar-angajala/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://github.com/punithkumar">
+  <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<a href="https://victorxbot.lovable.app">
+  <img src="https://img.shields.io/badge/VICTOR--X-Explore-451126?style=for-the-badge" alt="VICTOR-X" />
+</a>
+
+</div>
+
 ---
 
 ## About Me
 
-Hi, I'm **Angajala Punith Kumar**, a Diploma student in Computer Science and Artificial Intelligence from Andhra Pradesh, India, and the founder of **Naverion Technologies**.
+I'm a Diploma student in Computer Science and Artificial Intelligence, and the founder of **Naverion Technologies**.
 
-I enjoy building software and understanding what happens behind the interface — how application logic works, how data is organised and how different parts of a system communicate.
+I spend most of my time working on software products, understanding technical architectures, and learning how different engineering concepts fit together in real applications.
 
-Through my projects, I've been exploring software development, product architecture, API integrations and application design.
+My interests include:
 
-I'm currently putting more time into programming fundamentals, Java, Data Structures and Algorithms, OOP and SQL.
+- Software engineering and system design
+- Data structures and algorithmic problem-solving
+- Backend development and database architecture
+- Financial market data and quantitative analysis
+- Frontend engineering and interactive interfaces
+- Product development and entrepreneurship
 
-## What I'm Working On
+I believe in learning by building, testing, debugging, and improving actual software.
 
-- Improving my programming fundamentals through Java and TypeScript.
-- Practising Data Structures, Algorithms and logical problem-solving.
-- Understanding SQL, relational databases and application logic.
-- Building and improving software products through Naverion Technologies.
+---
 
-## Selected Work
+## Current Focus
 
-### 01. VICTOR-X
+**01 — Software Engineering**
 
-**XAUUSD Intelligent Signal Generation System**
+Strengthening my understanding of Java, object-oriented programming, data structures, algorithms, and database management systems.
 
-A market-intelligence and analytical signal-generation platform focused on XAUUSD.
+**02 — System Architecture**
 
-The application brings together market-data processing, multi-timeframe analysis, analytical validation and structured signal delivery.
+Learning how frontend applications, backend services, APIs, databases, and real-time data pipelines work together.
 
-**Engineering areas**
-- Market-data ingestion and normalization.
-- Multi-timeframe market analysis.
-- Market structure and liquidity analysis.
-- Technical indicator and momentum processing.
-- Quantitative research and mathematical validation.
-- Signal orchestration and application delivery.
+**03 — Product Development**
 
-**Reported product milestone:** 150+ active users.
+Building and maintaining software products through Naverion Technologies.
 
-**Main application stack:** React 19 · TypeScript 5.8 · TanStack Start · TanStack Router · Vite 8 · Supabase · PostgreSQL.
+**04 — Quantitative Research**
 
-**Live product:** [victorxbot.lovable.app](https://victorxbot.lovable.app)
+Exploring statistical methods, market structure, data analysis, and mathematical validation.
 
-<details>
-<summary>View technical stack and architecture</summary>
+---
 
-**Application Engineering**
+## Engineering Highlights
 
-React 19, TypeScript 5.8, TanStack Start, TanStack Router, TanStack Query, Vite 8.
+<details open>
+<summary><strong>VICTOR-X — Gold Market Intelligence System</strong></summary>
 
-**UI and Design System**
+<br/>
 
-Tailwind CSS 4, Radix UI, shadcn/ui-style components, Lucide React.
+<a href="https://victorxbot.lovable.app">
+  <img src="https://img.shields.io/badge/Live%20Product-451126?style=for-the-badge" alt="Live Product" />
+</a>
+<img src="https://img.shields.io/badge/Reported%20Active%20Users-150%2B-C77B9B?style=for-the-badge" alt="150+ reported active users" />
 
-**3D and Motion**
+**VICTOR-X** is an XAUUSD (Gold/USD) market intelligence and signal generation platform.
 
-Three.js, React Three Fiber, Drei, React Three Postprocessing, Framer Motion, Motion.
+The system combines multiple market-analysis components to evaluate market conditions and generate structured analytical signals.
 
-**Data Visualization**
+**Core engineering areas**
 
-TradingView Lightweight Charts, Recharts.
+- Multi-timeframe market analysis
+- Market structure and liquidity analysis
+- Price-action and indicator-based evaluation
+- Momentum and tick intelligence
+- Quantitative research and feature engineering
+- Mathematical validation and signal orchestration
+- Standard and Scalper analytical configurations
+- Signal lifecycle and account management
 
-**Backend and Database**
+**Technology architecture**
 
-Supabase, PostgreSQL, Supabase Auth, Row Level Security, Database RPC, Supabase Realtime, TanStack Server Functions.
+| Layer | Technologies |
+|---|---|
+| Application | React 19, TypeScript 5.8 |
+| Application framework | TanStack Start, TanStack Router |
+| Data fetching | TanStack Query |
+| Build tooling | Vite 8 |
+| UI | Tailwind CSS 4, Radix UI |
+| Motion | Framer Motion, Motion |
+| 3D | Three.js, React Three Fiber, Drei |
+| Charts | TradingView Lightweight Charts, Recharts |
+| Backend | Supabase, TanStack Server Functions |
+| Database | PostgreSQL |
+| Authentication | Supabase Auth |
+| Security | PostgreSQL Row Level Security |
+| Database operations | Supabase RPC |
+| Realtime | Supabase Realtime |
+| Validation | Zod |
+| Testing | Vitest, React Testing Library |
+| AI integration | Vercel AI SDK, OpenAI Provider Adapter, Lovable AI Gateway |
 
-**AI Integration**
+**Market data and external sources**
 
-Vercel AI SDK, OpenAI Provider Adapter, Lovable AI Gateway.
+- Binance PAXG/USDT
+- Dukascopy
+- Finnhub
+- Forex Factory
+- US Treasury reference data
+- ECB reference data
+- cTrader Open API — live relay integration is pending
 
-**Market Data Ecosystem**
+**Quantitative research**
 
-Binance PAXG/USDT, Dukascopy, Finnhub, Forex Factory, US Treasury and ECB Reference Data.
+The research environment explores:
 
-cTrader Open API live relay is pending.
+- Logistic Regression
+- CART Decision Trees
+- Random Forest
+- Gradient Boosting
+- Feature Engineering
+- Pattern Discovery
+- Walk-Forward Validation
 
-**Quantitative Research**
+These are research and experimental components; not every model is deployed in the production signal pipeline.
 
-Custom TypeScript Statistical Engine, Logistic Regression, CART Decision Trees, Random Forest, Gradient Boosting, Feature Engineering, Pattern Discovery and Walk-Forward Validation.
+**Architecture concepts**
 
-These include research and experimental capabilities. Not every research model is a deployed production feature.
+- Event-Driven Architecture
+- Modular Service Architecture
+- Data Processing Pipelines
+- Multi-Timeframe Analysis
+- Signal Orchestration
+- Mathematical Quality Assurance
 
-**Software Quality**
+**Product experience**
 
-Zod, Vitest, React Testing Library and automated unit tests.
+- Dynamic Island
+- Cinematic 3D Entry
+- Intelligence Observatory
+- NATASHA AI
+- Signal Lifecycle
+- Account and Wallet Management
 
-**Core Architecture**
+**Current product milestone**
 
-Event-Driven Architecture, Modular Service Architecture, Data Processing Pipelines, Multi-Timeframe Analysis, Signal Orchestration and Mathematical Quality Assurance.
+The platform has reached a reported 150+ active users.
 
-**Product Experience**
+A subscription model is planned for a future stage, with activation targeted at 1,300 users. Subscription billing and entitlement management are not currently live.
 
-Dynamic Island, Intelligence Observatory, NATASHA AI, Signal Lifecycle, Account and Wallet Management.
-
-**Future Roadmap**
-
-The subscription, billing and entitlement system is planned for the 1,300-user milestone. These features are not currently live.
+<a href="https://victorxbot.lovable.app">Explore VICTOR-X →</a>
 
 </details>
 
-### 02. Snack.Yoo
+<details>
+<summary><strong>Snack.Yoo — E-commerce Project</strong></summary>
 
-**E-commerce Project**
+<br/>
 
-An e-commerce project explored through storefront and shopping experience work.
+An e-commerce project focused on building an online shopping experience.
 
-### 03. Bermuda Universe
+My involvement includes product development and working through the requirements of an actual software project.
 
-**AI-Assisted Creative Project**
+</details>
 
-An exploration of AI-assisted visual storytelling and cinematic content workflows.
+<details>
+<summary><strong>Bermuda Universe — Creative Technology Project</strong></summary>
 
-### 04. NEXARA
+<br/>
 
-**Product / Creative Project**
+An AI-assisted creative project exploring digital experiences and cinematic presentation.
 
-A product project presented through a short visual showcase.
+</details>
 
-### 05. Binary Bot
+<details>
+<summary><strong>NEXARA — Product & Creative Showcase</strong></summary>
 
-**Software Project**
+<br/>
 
-An earlier software project in my project collection.
+A product and creative showcase focused on digital presentation and visual experience.
+
+</details>
+
+<details>
+<summary><strong>Binary Bot — Software Project</strong></summary>
+
+<br/>
+
+An earlier software project that contributed to my practical experience with building and developing applications.
+
+</details>
 
 ---
 
-## Engineering Focus
+## Technology & Tools
 
-These are the technologies and concepts I'm currently learning and working with.
+### Programming Languages
 
-| Area | Technologies / Concepts |
-|---|---|
-| Programming | Java, TypeScript, C, Python |
-| Computer Science | Data Structures, Algorithms, OOP |
-| Database | SQL, Relational Database Design |
-| Frontend | React, Next.js |
-| Backend | FastAPI, Firebase, Supabase |
-| Development | API Integration, Debugging, Testing |
-| Cloud & Tools | AWS, Vercel, GitHub |
-| Data & ML | Pandas, Matplotlib, PyTorch |
-| Design Tools | Figma, Framer, Canva |
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+</p>
 
-I don't treat a technology list as a measure of proficiency. My focus is on understanding the concepts and using them correctly in practical work.
+### Frontend Development
 
-## How I Approach Problems
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
+</p>
 
-**Understand the problem first.**
+### Backend & Database
 
-I try to understand the inputs, expected output and constraints before choosing an approach.
+<p>
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+</p>
 
-**Break down the logic.**
+### Development & Design Tools
 
-Large problems become easier to work with when separated into smaller steps.
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+</p>
 
-**Test beyond the normal case.**
+---
 
-I pay attention to edge cases, unexpected inputs and possible failures.
+## Engineering Approach
 
-**Understand the cause of a bug.**
+I try to understand the reasoning behind the code I write.
 
-Instead of hiding an error, I try to trace where it started and fix the underlying issue.
+My approach to development:
 
-## Achievements & Product Work
+1. Understand the problem before selecting a solution.
+2. Break complex requirements into smaller components.
+3. Design the data structures and application flow.
+4. Implement and test individual modules.
+5. Debug unexpected behaviour and validate results.
+6. Improve the system based on actual usage.
 
-- **Founder:** Naverion Technologies.
-- **VICTOR-X:** 150+ reported active users.
+I'm particularly interested in understanding how software behaves internally, not just how it looks from the outside.
 
+---
 
-## My Direction
+## Computer Science Learning
 
-I'm working towards becoming a strong software engineer with a good understanding of Computer Science fundamentals.
+Currently developing my foundations in:
 
-I want to get better at writing code, solving problems, understanding databases and designing applications that are easy to maintain.
+- Java and Object-Oriented Programming
+- Data Structures and Algorithms
+- Problem Solving and Complexity Analysis
+- Database Management Systems
+- SQL and Relational Database Design
+- Operating Systems
+- Computer Networks
+- Software Engineering and System Design
 
-I believe the best way to improve is to keep practising, building and understanding the work behind each solution.
+---
+
+## Founder — Naverion Technologies
+
+I'm building products under **Naverion Technologies**, focusing on software development, product engineering, and digital experiences.
+
+My goal is to build practical products, understand the engineering behind them, and grow through real development experience.
+
+---
 
 ## Connect
 
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/punith-kumar-angajala/)
-- **VICTOR-X:** [Explore the live product](https://victorxbot.lovable.app)
-- **GitHub:** [View my repositories](https://github.com/punithkumar)
+<p>
+  <a href="https://www.linkedin.com/in/punith-kumar-angajala/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/punithkumar">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://victorxbot.lovable.app">
+    <img src="https://img.shields.io/badge/VICTOR--X-Explore-451126?style=for-the-badge" alt="VICTOR-X" />
+  </a>
+</p>
 
 ---
 
-<p align="center">
-  <sub>Angajala Punith Kumar · Naverion Technologies</sub>
-</p>
+<div align="center">
+
+**ANGAJALA PUNITH KUMAR**
+
+Founder · Naverion Technologies
+
+<sub>Learning. Building. Improving.</sub>
+
+</div>
